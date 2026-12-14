@@ -1,0 +1,5 @@
+Copyright (c) 2026 Konstantin Grabko. All rights reserved.
+
+This repository contains a presentation page, images and a video of the ROBOS humanoid robot.
+No licence is granted to copy, modify, redistribute or use the images, video, text or the robot design shown,
+other than viewing this page and sharing links to it. Design files are not part of this repository.

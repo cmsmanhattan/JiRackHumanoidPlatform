@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ROBOS humanoid robot</title>
+<meta name="description" content="ROBOS — a full-size humanoid robot designed to be built affordably. Renders and walking simulation of the engineering model.">
+<meta property="og:title" content="ROBOS humanoid robot">
+<meta property="og:description" content="A full-size humanoid robot designed to be built affordably.">
+<meta property="og:image" content="assets/img/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Unbounded:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --studio: #eceef1; --paper: #f6f7f8; --pearl: #d6dae0; --steel: #8b939e; --graphite: #2b3038; --ink: #16191e; --visor: #0c0e12; --amber: #c68a1c;
+  --text: var(--ink); --muted: #555d68; --line: var(--pearl); --bg: var(--studio); --panel: var(--paper);
+  --display: "Unbounded", "Segoe UI", system-ui, sans-serif; --body: "Golos Text", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --text: #e8eaee; --muted: #a3aab4; --line: #2c3139; --bg: #14171b; --panel: #1b1f24; }
+}
+:root[data-theme="dark"] { --text: #e8eaee; --muted: #a3aab4; --line: #2c3139; --bg: #14171b; --panel: #1b1f24; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--bg); color: var(--text); font: 400 17px/1.6 var(--body); -webkit-font-smoothing: antialiased; }
+body[data-lang="en"] [lang="ru"], body[data-lang="ru"] [lang="en"] { display: none; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--amber); outline-offset: 3px; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+header.top { display: flex; align-items: center; justify-content: space-between; padding: 22px 0; }
+.mark { font: 600 22px/1 var(--display); letter-spacing: 0.04em; text-decoration: none; }
+.langs { display: flex; gap: 4px; }
+.langs button { font: 500 14px/1 var(--body); color: var(--muted); background: none; border: 1px solid transparent; border-radius: 6px; padding: 8px 10px; cursor: pointer; }
+.langs button[aria-pressed="true"] { color: var(--text); border-color: var(--line); background: var(--panel); }
+/* hero: the robot at its real proportions with a measuring rule */
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: center; padding: 24px 0 64px; }
+.hero h1 { font: 500 clamp(30px, 4.2vw, 50px)/1.12 var(--display); letter-spacing: -0.01em; margin: 0 0 22px; max-width: 15ch; }
+.lead { font-size: 19px; color: var(--muted); max-width: 34em; margin: 0 0 32px; }
+dl.facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0; margin: 0 0 36px; border-top: 1px solid var(--line); }
+dl.facts div { padding: 14px 16px 14px 0; border-bottom: 1px solid var(--line); }
+dl.facts dt { font-size: 14px; color: var(--muted); }
+dl.facts dd { margin: 2px 0 0; font: 500 21px/1.3 var(--display); }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.btn { display: inline-block; font: 500 16px/1 var(--body); text-decoration: none; padding: 15px 22px; border-radius: 8px; border: 1px solid var(--graphite); }
+.btn.primary { background: var(--graphite); color: #fff; }
+.btn.ghost { color: var(--text); border-color: var(--line); background: var(--panel); }
+.figure { position: relative; margin: 0; }
+.figure img { display: block; width: 100%; height: auto; border-radius: 4px; }
+.rule { position: absolute; left: 72.92%; top: 9.875%; height: 81.500%; width: 18px; border-left: 1.5px solid var(--amber); }
+.rule::before, .rule::after { content: ""; position: absolute; left: -1.5px; width: 14px; border-top: 1.5px solid var(--amber); }
+.rule::before { top: 0; } .rule::after { bottom: 0; }
+.rule > span { position: absolute; top: 50%; left: 10px; transform: translateY(-50%); font: 500 15px/1 var(--display); color: var(--graphite); background: rgba(255,255,255,0.75); padding: 6px 8px; border-radius: 4px; white-space: nowrap; }
+@media (prefers-reduced-motion: no-preference) {
+  .rule { transform-origin: bottom; animation: rise 1.4s cubic-bezier(.2,.7,.2,1) .3s both; }
+  @keyframes rise { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+}
+section { padding: 72px 0; border-top: 1px solid var(--line); }
+h2 { font: 500 clamp(24px, 2.6vw, 32px)/1.2 var(--display); margin: 0 0 12px; }
+.sub { color: var(--muted); margin: 0 0 32px; max-width: 40em; }
+/* film on the visor-black band */
+.film { background: var(--visor); color: #e9ebee; border-top: 0; }
+.film .sub { color: #a6adb7; }
+.film video { display: block; width: 100%; height: auto; border-radius: 4px; background: #000; }
+.gallery { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.gallery figure { margin: 0; }
+.gallery img { display: block; width: 100%; height: auto; border-radius: 4px; }
+.gallery figcaption { font-size: 14px; color: var(--muted); padding-top: 8px; }
+.inside { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 36px 40px; margin: 0; padding: 0; list-style: none; }
+.inside h3 { font: 600 18px/1.35 var(--body); margin: 0 0 6px; }
+.inside p { margin: 0; color: var(--muted); }
+.status { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px; }
+.status h3 { font: 500 18px/1.3 var(--display); margin: 0 0 14px; }
+.status ul { margin: 0; padding: 0; list-style: none; }
+.status li { padding: 12px 0 12px 26px; border-bottom: 1px solid var(--line); position: relative; }
+.status li::before { content: ""; position: absolute; left: 2px; top: 20px; width: 10px; height: 10px; border-radius: 50%; }
+.done li::before { background: var(--graphite); }
+:root[data-theme="dark"] .done li::before { background: #e8eaee; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .done li::before { background: #e8eaee; } }
+.next li::before { border: 2px solid var(--amber); }
+.contact address { font-style: normal; font-size: 19px; line-height: 1.7; }
+.contact a { text-underline-offset: 3px; }
+footer { padding: 32px 0 48px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); }
+footer p { margin: 0 0 6px; max-width: 60em; }
+@media (max-width: 900px) {
+  .hero { grid-template-columns: 1fr; gap: 28px; }
+  .hero .figure { max-width: 460px; }
+  .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .inside { grid-template-columns: 1fr 1fr; }
+  .status { grid-template-columns: 1fr; gap: 24px; }
+}
+@media (max-width: 560px) {
+  .wrap { padding: 0 16px; }
+  .inside { grid-template-columns: 1fr; }
+  dl.facts dd { font-size: 18px; }
+  section { padding: 52px 0; }
+}
+</style>
+</head>
+<body data-lang="en">
+<div class="wrap">
+  <header class="top">
+    <a class="mark" href="#">ROBOS</a>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-set="en" aria-pressed="true">EN</button>
+      <button type="button" data-set="ru" aria-pressed="false">RU</button>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div>
+      <h1><span lang="en">A full-size humanoid robot, designed to be built affordably</span><span lang="ru">Человекоподобный робот в полный рост, рассчитанный на недорогое производство</span></h1>
+      <p class="lead"><span lang="en">ROBOS stands 1.66 m tall and has 29 motorised joints plus dexterous five-finger hands. The mechanical design is complete, and the robot already walks and recovers from pushes in physics simulation. The first physical prototype is next.</span><span lang="ru">Рост ROBOS — 1,66 м, у него 29 суставов с моторами и пятипалые кисти. Механика спроектирована полностью; в физической симуляции робот уже ходит и удерживается после толчков. Следующий шаг — первый опытный образец.</span></p>
+      <dl class="facts">
+        <div><dt><span lang="en">Height</span><span lang="ru">Рост</span></dt><dd><span lang="en">1.66 m</span><span lang="ru">1,66 м</span></dd></div>
+        <div><dt><span lang="en">Weight with hands</span><span lang="ru">Масса с кистями</span></dt><dd><span lang="en">about 49 kg</span><span lang="ru">около 49 кг</span></dd></div>
+        <div><dt><span lang="en">Motorised joints</span><span lang="ru">Суставов с моторами</span></dt><dd><span lang="en">29, plus hands</span><span lang="ru">29 и кисти</span></dd></div>
+        <div><dt><span lang="en">Power</span><span lang="ru">Питание</span></dt><dd><span lang="en">Swappable batteries</span><span lang="ru">Сменные батареи</span></dd></div>
+      </dl>
+      <div class="actions">
+        <a class="btn primary" href="#walk"><span lang="en">Watch it walk</span><span lang="ru">Смотреть, как он ходит</span></a>
+        <a class="btn ghost" href="#contact"><span lang="en">Contact</span><span lang="ru">Связаться</span></a>
+      </div>
+    </div>
+    <figure class="figure">
+      <img src="assets/img/hero.jpg" width="1200" height="1600" alt="ROBOS humanoid robot standing, three-quarter view">
+      <div class="rule" aria-hidden="true"><span><span lang="en">1.66 m</span><span lang="ru">1,66 м</span></span></div>
+    </figure>
+  </div>
+</div>
+
+<section class="film" id="walk">
+  <div class="wrap">
+    <h2><span lang="en">Walking</span><span lang="ru">Ходьба</span></h2>
+    <p class="sub"><span lang="en">The robot walking with its own balance controller in a physics simulation. Rendered from the engineering model; hands are not shown.</span><span lang="ru">Робот идёт со своей системой равновесия в физической симуляции. Картинка — по инженерной модели, кисти не показаны.</span></p>
+    <video controls muted playsinline loop preload="metadata" poster="assets/media/walk_poster.jpg">
+      <source src="assets/media/walk.mp4" type="video/mp4">
+    </video>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2><span lang="en">All sides</span><span lang="ru">Со всех сторон</span></h2>
+    <p class="sub"><span lang="en">Renders of the current engineering model. Hands are not shown.</span><span lang="ru">Изображения текущей инженерной модели. Кисти не показаны.</span></p>
+    <div class="gallery">
+      <figure><img src="assets/img/front.jpg" loading="lazy" width="1600" height="1600" alt="Front view"><figcaption><span lang="en">Front</span><span lang="ru">Спереди</span></figcaption></figure>
+      <figure><img src="assets/img/side.jpg" loading="lazy" width="1600" height="1600" alt="Side view"><figcaption><span lang="en">Side</span><span lang="ru">Сбоку</span></figcaption></figure>
+      <figure><img src="assets/img/back34.jpg" loading="lazy" width="1600" height="1600" alt="Back three-quarter view"><figcaption><span lang="en">Back</span><span lang="ru">Сзади</span></figcaption></figure>
+      <figure><img src="assets/img/upper.jpg" loading="lazy" width="1600" height="1600" alt="Upper body"><figcaption><span lang="en">Upper body</span><span lang="ru">Верх корпуса</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2><span lang="en">What it can do</span><span lang="ru">Что он умеет</span></h2>
+    <p class="sub"><span lang="en">What is already designed and checked in simulation.</span><span lang="ru">Что уже спроектировано и проверено в симуляции.</span></p>
+    <ul class="inside">
+      <li><h3><span lang="en">Walks and keeps its balance</span><span lang="ru">Ходит и держит равновесие</span></h3><p><span lang="en">Plans its footsteps and takes a recovery step after a push.</span><span lang="ru">Сам выбирает, куда ставить ногу, и делает спасательный шаг после толчка.</span></p></li>
+      <li><h3><span lang="en">Ready to learn</span><span lang="ru">Готов к обучению</span></h3><p><span lang="en">The model is prepared for reinforcement-learning training in NVIDIA Isaac.</span><span lang="ru">Модель подготовлена для обучения ходьбе в NVIDIA Isaac.</span></p></li>
+      <li><h3><span lang="en">Sees its surroundings</span><span lang="ru">Видит, что вокруг</span></h3><p><span lang="en">A depth camera in the chest, a lidar and a camera in the head.</span><span lang="ru">Камера глубины в груди, лидар и камера в голове.</span></p></li>
+      <li><h3><span lang="en">Swaps its batteries</span><span lang="ru">Меняет батареи</span></h3><p><span lang="en">Battery packs slide out of the chest, so a flat battery is swapped instead of waiting for a charge.</span><span lang="ru">Батарейные блоки вынимаются из груди: севшую батарею меняют, а не ждут зарядки.</span></p></li>
+      <li><h3><span lang="en">Thinks on board</span><span lang="ru">Думает сам</span></h3><p><span lang="en">An NVIDIA Jetson computer runs perception and control inside the robot.</span><span lang="ru">Компьютер NVIDIA Jetson внутри робота отвечает за зрение и управление.</span></p></li>
+      <li><h3><span lang="en">Built to be affordable</span><span lang="ru">Недорог в производстве</span></h3><p><span lang="en">A printed composite body over a metal frame keeps parts simple to make.</span><span lang="ru">Печатный композитный корпус на металлическом каркасе — детали просто изготовить.</span></p></li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2><span lang="en">Where it stands</span><span lang="ru">Где мы сейчас</span></h2>
+    <div class="status">
+      <div class="done">
+        <h3><span lang="en">Done</span><span lang="ru">Сделано</span></h3>
+        <ul>
+          <li><span lang="en">Complete mechanical design of every part, checked for strength and for 3D printing</span><span lang="ru">Механика всех деталей, проверенная на прочность и печать</span></li>
+          <li><span lang="en">Walking and push recovery in physics simulation</span><span lang="ru">Ходьба и удержание после толчков в физической симуляции</span></li>
+          <li><span lang="en">Simulation model ready for training in NVIDIA Isaac</span><span lang="ru">Модель для обучения в NVIDIA Isaac</span></li>
+        </ul>
+      </div>
+      <div class="next">
+        <h3><span lang="en">Next</span><span lang="ru">Дальше</span></h3>
+        <ul>
+          <li><span lang="en">Build the first physical prototype</span><span lang="ru">Собрать первый опытный образец</span></li>
+          <li><span lang="en">Train walking skills in simulation and move them to the robot</span><span lang="ru">Обучить навыки ходьбы в симуляции и перенести на робота</span></li>
+          <li><span lang="en">Public demonstration with dexterous hands</span><span lang="ru">Показать робота вживую, с кистями</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2><span lang="en">Contact</span><span lang="ru">Контакты</span></h2>
+    <p class="sub"><span lang="en">For investment and partnership enquiries.</span><span lang="ru">По вопросам инвестиций и сотрудничества.</span></p>
+    <address>Konstantin Grabko<br>
+      <a href="mailto:grabko@cmsmanhattan.com">grabko@cmsmanhattan.com</a><br>
+      <span lang="en">New York, USA</span><span lang="ru">Нью-Йорк, США</span></address>
+  </div>
+</section>
+
+<div class="wrap">
+  <footer>
+    <p>© 2026 Konstantin Grabko. <span lang="en">All rights reserved.</span><span lang="ru">Все права защищены.</span></p>
+    <p><span lang="en">Images and video are renders of the engineering model. Design files, drawings and parts lists are not published, and no licence to use this design is granted.</span><span lang="ru">Изображения и видео — по инженерной модели. Файлы деталей, чертежи и спецификации не публикуются; права на использование конструкции не передаются.</span></p>
+  </footer>
+</div>
+
+<script>
+(function () {
+  var KEY = 'robos-lang', body = document.body, btns = document.querySelectorAll('.langs button');
+  function set(l) {
+    body.setAttribute('data-lang', l); document.documentElement.setAttribute('lang', l);
+    btns.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.set === l)); });
+    try { localStorage.setItem(KEY, l); } catch (e) {}
+  }
+  var saved = null; try { saved = localStorage.getItem(KEY); } catch (e) {}
+  set(saved || ((navigator.language || '').toLowerCase().indexOf('ru') === 0 ? 'ru' : 'en'));
+  btns.forEach(function (b) { b.addEventListener('click', function () { set(b.dataset.set); }); });
+})();
+</script>
+</body>
+</html>
