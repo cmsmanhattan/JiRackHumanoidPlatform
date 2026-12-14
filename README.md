@@ -56,6 +56,8 @@ What is already designed and checked in simulation.
 
 For investment and partnership enquiries.
 
+[ULTRAS — seed funding plan](ULTRAS — seed funding plan.md)
+
 Konstantin Grabko<br>
 [grabko@cmsmanhattan.com](mailto:grabko@cmsmanhattan.com)<br>
 New York, USA
