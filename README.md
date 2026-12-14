@@ -1,12 +1,66 @@
-# ROBOS humanoid robot
+<h1 align="center">ULTRAS</h1>
 
-A full-size humanoid robot designed to be built affordably: 1.66 m tall, about 49 kg with hands, 29 motorised joints plus dexterous hands.
-The mechanical design is complete; the robot walks and recovers from pushes in physics simulation. The first physical prototype is next.
+<p align="center"><b>A full-size humanoid robot, designed to be built affordably</b></p>
 
-**See the page:** open `index.html`, or the GitHub Pages site of this repository.
+<p align="center"><a href="https://cmsmanhattan.github.io/JiRackHumanoidPlatform/">Open the website</a> · <a href="https://cmsmanhattan.github.io/JiRackHumanoidPlatform/#walk">Watch it walk</a> · <a href="#contact">Contact</a></p>
 
-Images and video are renders of the engineering model. Design files, drawings and parts lists are not published.
+<p align="center"><img src="assets/img/hero.jpg" width="420" alt="ULTRAS humanoid robot standing, three-quarter view"></p>
 
-Contact: Konstantin Grabko, grabko@cmsmanhattan.com, New York, USA.
+ULTRAS stands 1.66 m tall and has 29 motorised joints plus dexterous five-finger hands. The mechanical design is complete, and the robot already walks and recovers from pushes in physics simulation. The first physical prototype is next.
 
-© 2026 Konstantin Grabko. All rights reserved. See `LICENSE.txt`.
+| Height | Weight with hands | Motorised joints | Power |
+|---|---|---|---|
+| 1.66 m | about 49 kg | 29, plus hands | Swappable batteries |
+
+## Walking
+
+The robot walking with its own balance controller in a physics simulation. Rendered from the engineering model.
+
+<a href="https://cmsmanhattan.github.io/JiRackHumanoidPlatform/#walk"><img src="assets/media/walk_poster.jpg" width="100%" alt="ULTRAS walking in simulation — click to play the video"></a>
+
+[Play the video](assets/media/walk.mp4)
+
+## All sides
+
+Renders of the current engineering model.
+
+<table>
+<tr>
+<td align="center"><img src="assets/img/front.jpg" width="200" alt="Front view"><br>Front</td>
+<td align="center"><img src="assets/img/side.jpg" width="200" alt="Side view"><br>Side</td>
+<td align="center"><img src="assets/img/back34.jpg" width="200" alt="Back view"><br>Back</td>
+<td align="center"><img src="assets/img/upper.jpg" width="200" alt="Upper body"><br>Upper body</td>
+</tr>
+</table>
+
+## What it can do
+
+What is already designed and checked in simulation.
+
+- **Walks and keeps its balance.** Plans its footsteps and takes a recovery step after a push.
+- **Ready to learn.** The model is prepared for reinforcement-learning training in NVIDIA Isaac.
+- **Sees its surroundings.** A depth camera in the chest, a lidar and a camera in the head.
+- **Swaps its batteries.** Battery packs slide out of the chest, so a flat battery is swapped instead of waiting for a charge.
+- **Thinks on board.** An NVIDIA Jetson computer runs perception and control inside the robot.
+- **Built to be affordable.** A printed composite body over a metal frame keeps parts simple to make.
+
+## Where it stands
+
+| Done | Next |
+|---|---|
+| Complete mechanical design of every part, checked for strength and for 3D printing | Build the first physical prototype |
+| Walking and push recovery in physics simulation | Train walking skills in simulation and move them to the robot |
+| Simulation model ready for training in NVIDIA Isaac | Public demonstration with dexterous hands |
+
+<h2 id="contact">Contact</h2>
+
+For investment and partnership enquiries.
+
+Konstantin Grabko<br>
+[grabko@cmsmanhattan.com](mailto:grabko@cmsmanhattan.com)<br>
+New York, USA
+
+
+---
+
+© 2026 Konstantin Grabko. All rights reserved. Images and video are renders of the engineering model. Design files, drawings and parts lists are not published, and no licence to use this design is granted. See [LICENSE.txt](LICENSE.txt).

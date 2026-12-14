@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ROBOS humanoid robot</title>
-<meta name="description" content="ROBOS — a full-size humanoid robot designed to be built affordably. Renders and walking simulation of the engineering model.">
-<meta property="og:title" content="ROBOS humanoid robot">
+<title>ULTRAS humanoid robot</title>
+<meta name="description" content="ULTRAS — a full-size humanoid robot designed to be built affordably. Renders and walking simulation of the engineering model.">
+<meta property="og:title" content="ULTRAS humanoid robot">
 <meta property="og:description" content="A full-size humanoid robot designed to be built affordably.">
 <meta property="og:image" content="assets/img/hero.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -48,7 +48,7 @@ dl.facts dd { margin: 2px 0 0; font: 500 21px/1.3 var(--display); }
 .btn.ghost { color: var(--text); border-color: var(--line); background: var(--panel); }
 .figure { position: relative; margin: 0; }
 .figure img { display: block; width: 100%; height: auto; border-radius: 4px; }
-.rule { position: absolute; left: 72.92%; top: 9.875%; height: 81.500%; width: 18px; border-left: 1.5px solid var(--amber); }
+.rule { position: absolute; left: 75.33%; top: 9.875%; height: 81.500%; width: 18px; border-left: 1.5px solid var(--amber); }
 .rule::before, .rule::after { content: ""; position: absolute; left: -1.5px; width: 14px; border-top: 1.5px solid var(--amber); }
 .rule::before { top: 0; } .rule::after { bottom: 0; }
 .rule > span { position: absolute; top: 50%; left: 10px; transform: translateY(-50%); font: 500 15px/1 var(--display); color: var(--graphite); background: rgba(255,255,255,0.75); padding: 6px 8px; border-radius: 4px; white-space: nowrap; }
@@ -101,39 +101,35 @@ footer p { margin: 0 0 6px; max-width: 60em; }
 <body data-lang="en">
 <div class="wrap">
   <header class="top">
-    <a class="mark" href="#">ROBOS</a>
-    <div class="langs" role="group" aria-label="Language">
-      <button type="button" data-set="en" aria-pressed="true">EN</button>
-      <button type="button" data-set="ru" aria-pressed="false">RU</button>
-    </div>
+    <a class="mark" href="#">ULTRAS</a>
   </header>
 
   <div class="hero">
     <div>
-      <h1><span lang="en">A full-size humanoid robot, designed to be built affordably</span><span lang="ru">Человекоподобный робот в полный рост, рассчитанный на недорогое производство</span></h1>
-      <p class="lead"><span lang="en">ROBOS stands 1.66 m tall and has 29 motorised joints plus dexterous five-finger hands. The mechanical design is complete, and the robot already walks and recovers from pushes in physics simulation. The first physical prototype is next.</span><span lang="ru">Рост ROBOS — 1,66 м, у него 29 суставов с моторами и пятипалые кисти. Механика спроектирована полностью; в физической симуляции робот уже ходит и удерживается после толчков. Следующий шаг — первый опытный образец.</span></p>
+      <h1>A full-size humanoid robot, designed to be built affordably</h1>
+      <p class="lead">ULTRAS stands 1.66 m tall and has 29 motorised joints plus dexterous five-finger hands. The mechanical design is complete, and the robot already walks and recovers from pushes in physics simulation. The first physical prototype is next.</p>
       <dl class="facts">
-        <div><dt><span lang="en">Height</span><span lang="ru">Рост</span></dt><dd><span lang="en">1.66 m</span><span lang="ru">1,66 м</span></dd></div>
-        <div><dt><span lang="en">Weight with hands</span><span lang="ru">Масса с кистями</span></dt><dd><span lang="en">about 49 kg</span><span lang="ru">около 49 кг</span></dd></div>
-        <div><dt><span lang="en">Motorised joints</span><span lang="ru">Суставов с моторами</span></dt><dd><span lang="en">29, plus hands</span><span lang="ru">29 и кисти</span></dd></div>
-        <div><dt><span lang="en">Power</span><span lang="ru">Питание</span></dt><dd><span lang="en">Swappable batteries</span><span lang="ru">Сменные батареи</span></dd></div>
+        <div><dt>Height</dt><dd>1.66 m</dd></div>
+        <div><dt>Weight with hands</dt><dd>about 49 kg</dd></div>
+        <div><dt>Motorised joints</dt><dd>29, plus hands</dd></div>
+        <div><dt>Power</dt><dd>Swappable batteries</dd></div>
       </dl>
       <div class="actions">
-        <a class="btn primary" href="#walk"><span lang="en">Watch it walk</span><span lang="ru">Смотреть, как он ходит</span></a>
-        <a class="btn ghost" href="#contact"><span lang="en">Contact</span><span lang="ru">Связаться</span></a>
+        <a class="btn primary" href="#walk">Watch it walk</a>
+        <a class="btn ghost" href="#contact">Contact</a>
       </div>
     </div>
     <figure class="figure">
-      <img src="assets/img/hero.jpg" width="1200" height="1600" alt="ROBOS humanoid robot standing, three-quarter view">
-      <div class="rule" aria-hidden="true"><span><span lang="en">1.66 m</span><span lang="ru">1,66 м</span></span></div>
+      <img src="assets/img/hero.jpg" width="1200" height="1600" alt="ULTRAS humanoid robot standing, three-quarter view">
+      <div class="rule" aria-hidden="true"><span>1.66 m</span></div>
     </figure>
   </div>
 </div>
 
 <section class="film" id="walk">
   <div class="wrap">
-    <h2><span lang="en">Walking</span><span lang="ru">Ходьба</span></h2>
-    <p class="sub"><span lang="en">The robot walking with its own balance controller in a physics simulation. Rendered from the engineering model; hands are not shown.</span><span lang="ru">Робот идёт со своей системой равновесия в физической симуляции. Картинка — по инженерной модели, кисти не показаны.</span></p>
+    <h2>Walking</h2>
+    <p class="sub">The robot walking with its own balance controller in a physics simulation. Rendered from the engineering model.</p>
     <video controls muted playsinline loop preload="metadata" poster="assets/media/walk_poster.jpg">
       <source src="assets/media/walk.mp4" type="video/mp4">
     </video>
@@ -142,50 +138,50 @@ footer p { margin: 0 0 6px; max-width: 60em; }
 
 <section>
   <div class="wrap">
-    <h2><span lang="en">All sides</span><span lang="ru">Со всех сторон</span></h2>
-    <p class="sub"><span lang="en">Renders of the current engineering model. Hands are not shown.</span><span lang="ru">Изображения текущей инженерной модели. Кисти не показаны.</span></p>
+    <h2>All sides</h2>
+    <p class="sub">Renders of the current engineering model.</p>
     <div class="gallery">
-      <figure><img src="assets/img/front.jpg" loading="lazy" width="1600" height="1600" alt="Front view"><figcaption><span lang="en">Front</span><span lang="ru">Спереди</span></figcaption></figure>
-      <figure><img src="assets/img/side.jpg" loading="lazy" width="1600" height="1600" alt="Side view"><figcaption><span lang="en">Side</span><span lang="ru">Сбоку</span></figcaption></figure>
-      <figure><img src="assets/img/back34.jpg" loading="lazy" width="1600" height="1600" alt="Back three-quarter view"><figcaption><span lang="en">Back</span><span lang="ru">Сзади</span></figcaption></figure>
-      <figure><img src="assets/img/upper.jpg" loading="lazy" width="1600" height="1600" alt="Upper body"><figcaption><span lang="en">Upper body</span><span lang="ru">Верх корпуса</span></figcaption></figure>
+      <figure><img src="assets/img/front.jpg" loading="lazy" width="1600" height="1600" alt="Front view"><figcaption>Front</figcaption></figure>
+      <figure><img src="assets/img/side.jpg" loading="lazy" width="1600" height="1600" alt="Side view"><figcaption>Side</figcaption></figure>
+      <figure><img src="assets/img/back34.jpg" loading="lazy" width="1600" height="1600" alt="Back three-quarter view"><figcaption>Back</figcaption></figure>
+      <figure><img src="assets/img/upper.jpg" loading="lazy" width="1600" height="1600" alt="Upper body"><figcaption>Upper body</figcaption></figure>
     </div>
   </div>
 </section>
 
 <section>
   <div class="wrap">
-    <h2><span lang="en">What it can do</span><span lang="ru">Что он умеет</span></h2>
-    <p class="sub"><span lang="en">What is already designed and checked in simulation.</span><span lang="ru">Что уже спроектировано и проверено в симуляции.</span></p>
+    <h2>What it can do</h2>
+    <p class="sub">What is already designed and checked in simulation.</p>
     <ul class="inside">
-      <li><h3><span lang="en">Walks and keeps its balance</span><span lang="ru">Ходит и держит равновесие</span></h3><p><span lang="en">Plans its footsteps and takes a recovery step after a push.</span><span lang="ru">Сам выбирает, куда ставить ногу, и делает спасательный шаг после толчка.</span></p></li>
-      <li><h3><span lang="en">Ready to learn</span><span lang="ru">Готов к обучению</span></h3><p><span lang="en">The model is prepared for reinforcement-learning training in NVIDIA Isaac.</span><span lang="ru">Модель подготовлена для обучения ходьбе в NVIDIA Isaac.</span></p></li>
-      <li><h3><span lang="en">Sees its surroundings</span><span lang="ru">Видит, что вокруг</span></h3><p><span lang="en">A depth camera in the chest, a lidar and a camera in the head.</span><span lang="ru">Камера глубины в груди, лидар и камера в голове.</span></p></li>
-      <li><h3><span lang="en">Swaps its batteries</span><span lang="ru">Меняет батареи</span></h3><p><span lang="en">Battery packs slide out of the chest, so a flat battery is swapped instead of waiting for a charge.</span><span lang="ru">Батарейные блоки вынимаются из груди: севшую батарею меняют, а не ждут зарядки.</span></p></li>
-      <li><h3><span lang="en">Thinks on board</span><span lang="ru">Думает сам</span></h3><p><span lang="en">An NVIDIA Jetson computer runs perception and control inside the robot.</span><span lang="ru">Компьютер NVIDIA Jetson внутри робота отвечает за зрение и управление.</span></p></li>
-      <li><h3><span lang="en">Built to be affordable</span><span lang="ru">Недорог в производстве</span></h3><p><span lang="en">A printed composite body over a metal frame keeps parts simple to make.</span><span lang="ru">Печатный композитный корпус на металлическом каркасе — детали просто изготовить.</span></p></li>
+      <li><h3>Walks and keeps its balance</h3><p>Plans its footsteps and takes a recovery step after a push.</p></li>
+      <li><h3>Ready to learn</h3><p>The model is prepared for reinforcement-learning training in NVIDIA Isaac.</p></li>
+      <li><h3>Sees its surroundings</h3><p>A depth camera in the chest, a lidar and a camera in the head.</p></li>
+      <li><h3>Swaps its batteries</h3><p>Battery packs slide out of the chest, so a flat battery is swapped instead of waiting for a charge.</p></li>
+      <li><h3>Thinks on board</h3><p>An NVIDIA Jetson computer runs perception and control inside the robot.</p></li>
+      <li><h3>Built to be affordable</h3><p>A printed composite body over a metal frame keeps parts simple to make.</p></li>
     </ul>
   </div>
 </section>
 
 <section>
   <div class="wrap">
-    <h2><span lang="en">Where it stands</span><span lang="ru">Где мы сейчас</span></h2>
+    <h2>Where it stands</h2>
     <div class="status">
       <div class="done">
-        <h3><span lang="en">Done</span><span lang="ru">Сделано</span></h3>
+        <h3>Done</h3>
         <ul>
-          <li><span lang="en">Complete mechanical design of every part, checked for strength and for 3D printing</span><span lang="ru">Механика всех деталей, проверенная на прочность и печать</span></li>
-          <li><span lang="en">Walking and push recovery in physics simulation</span><span lang="ru">Ходьба и удержание после толчков в физической симуляции</span></li>
-          <li><span lang="en">Simulation model ready for training in NVIDIA Isaac</span><span lang="ru">Модель для обучения в NVIDIA Isaac</span></li>
+          <li>Complete mechanical design of every part, checked for strength and for 3D printing</li>
+          <li>Walking and push recovery in physics simulation</li>
+          <li>Simulation model ready for training in NVIDIA Isaac</li>
         </ul>
       </div>
       <div class="next">
-        <h3><span lang="en">Next</span><span lang="ru">Дальше</span></h3>
+        <h3>Next</h3>
         <ul>
-          <li><span lang="en">Build the first physical prototype</span><span lang="ru">Собрать первый опытный образец</span></li>
-          <li><span lang="en">Train walking skills in simulation and move them to the robot</span><span lang="ru">Обучить навыки ходьбы в симуляции и перенести на робота</span></li>
-          <li><span lang="en">Public demonstration with dexterous hands</span><span lang="ru">Показать робота вживую, с кистями</span></li>
+          <li>Build the first physical prototype</li>
+          <li>Train walking skills in simulation and move them to the robot</li>
+          <li>Public demonstration with dexterous hands</li>
         </ul>
       </div>
     </div>
@@ -194,33 +190,20 @@ footer p { margin: 0 0 6px; max-width: 60em; }
 
 <section class="contact" id="contact">
   <div class="wrap">
-    <h2><span lang="en">Contact</span><span lang="ru">Контакты</span></h2>
-    <p class="sub"><span lang="en">For investment and partnership enquiries.</span><span lang="ru">По вопросам инвестиций и сотрудничества.</span></p>
+    <h2>Contact</h2>
+    <p class="sub">For investment and partnership enquiries.</p>
     <address>Konstantin Grabko<br>
       <a href="mailto:grabko@cmsmanhattan.com">grabko@cmsmanhattan.com</a><br>
-      <span lang="en">New York, USA</span><span lang="ru">Нью-Йорк, США</span></address>
+      New York, USA</address>
   </div>
 </section>
 
 <div class="wrap">
   <footer>
-    <p>© 2026 Konstantin Grabko. <span lang="en">All rights reserved.</span><span lang="ru">Все права защищены.</span></p>
-    <p><span lang="en">Images and video are renders of the engineering model. Design files, drawings and parts lists are not published, and no licence to use this design is granted.</span><span lang="ru">Изображения и видео — по инженерной модели. Файлы деталей, чертежи и спецификации не публикуются; права на использование конструкции не передаются.</span></p>
+    <p>© 2026 Konstantin Grabko. All rights reserved.</p>
+    <p>Images and video are renders of the engineering model. Design files, drawings and parts lists are not published, and no licence to use this design is granted.</p>
   </footer>
 </div>
 
-<script>
-(function () {
-  var KEY = 'robos-lang', body = document.body, btns = document.querySelectorAll('.langs button');
-  function set(l) {
-    body.setAttribute('data-lang', l); document.documentElement.setAttribute('lang', l);
-    btns.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.set === l)); });
-    try { localStorage.setItem(KEY, l); } catch (e) {}
-  }
-  var saved = null; try { saved = localStorage.getItem(KEY); } catch (e) {}
-  set(saved || ((navigator.language || '').toLowerCase().indexOf('ru') === 0 ? 'ru' : 'en'));
-  btns.forEach(function (b) { b.addEventListener('click', function () { set(b.dataset.set); }); });
-})();
-</script>
 </body>
 </html>
