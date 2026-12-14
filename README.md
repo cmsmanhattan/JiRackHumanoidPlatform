@@ -44,6 +44,32 @@ What is already designed and checked in simulation.
 - **Thinks on board.** An NVIDIA Jetson computer runs perception and control inside the robot.
 - **Built to be affordable.** A printed composite body over a metal frame keeps parts simple to make.
 
+## Brain
+
+ULTRAS thinks with JiRack Ternary Precision 72B, our own large language model. Two other JiRack models are available as options.
+
+### JiRack Ternary Precision 72B
+
+Understands what people say, plans a task step by step and picks which skill the robot runs next. Its weights are ternary, so it needs far less memory than a standard 72B model. 98.3% on our tool-calling test and 75.9% on BFCL v3.
+
+[Try the demo](https://huggingface.co/spaces/CMSManhattan/JiRackTernaryPrecision-72B-demo)
+
+### Option: JiRack Ternary Precision 36B
+
+Built for agents and tool calls, and small enough to run offline: about 11 GB of GPU memory, or a plain CPU. 98.3% on our tool-calling test and 75.1% on BFCL v3.
+
+[Model page](https://huggingface.co/CMSManhattan/JiRackTernaryPrecision-36B)
+
+### Option: JiRack Federal 37B
+
+Plans a robot task and writes it as actions the robot can run, such as driving to a point, and calls tools. Every action it writes passes the robot's own safety checks before anything moves. Built for US federal research programs such as SBIR.
+
+[Model page](https://huggingface.co/CMSManhattan/JiRack-Federal-37B)
+
+### Brain and body
+
+JiRack decides what to do; the NVIDIA Jetson inside the robot sees, keeps balance and moves.
+
 ## Where it stands
 
 | Done | Next |
