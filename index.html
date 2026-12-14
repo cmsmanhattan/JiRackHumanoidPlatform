@@ -166,6 +166,36 @@ footer p { margin: 0 0 6px; max-width: 60em; }
 
 <section>
   <div class="wrap">
+    <h2>Brain</h2>
+    <p class="sub">ULTRAS thinks with JiRack Ternary Precision 72B, our own large language model. Two other JiRack models are available as options.</p>
+    <ul class="inside">
+      <li>
+        <h3>JiRack Ternary Precision 72B</h3>
+        <p>Understands what people say, plans a task step by step and picks which skill the robot runs next. Its weights are ternary, so it needs far less memory than a standard 72B model. 98.3% on our tool-calling test and 75.9% on BFCL v3.</p>
+        <p><a href="https://huggingface.co/spaces/CMSManhattan/JiRackTernaryPrecision-72B-demo" target="_blank" rel="noopener">Try the demo</a></p>
+      </li>
+      <li>
+        <h3>Option: JiRack Ternary Precision 36B</h3>
+        <p>Built for agents and tool calls, and small enough to run offline: about 11 GB of GPU memory, or a plain CPU. 98.3% on our tool-calling test and 75.1% on BFCL v3.</p>
+        <p><a href="https://huggingface.co/CMSManhattan/JiRackTernaryPrecision-36B" target="_blank" rel="noopener">Model page</a></p>
+      </li>
+      <li>
+        <h3>Option: JiRack Federal 37B</h3>
+        <p>Plans a robot task and writes it as actions the robot can run, such as driving to a point, and calls tools. Every action it writes passes the robot's own safety checks before anything moves. Built for US federal research programs such as SBIR.</p>
+        <p><a href="https://huggingface.co/CMSManhattan/JiRack-Federal-37B" target="_blank" rel="noopener">Model page</a></p>
+      </li>
+      <li>
+        <h3>Brain and body</h3>
+        <p>JiRack decides what to do; the NVIDIA Jetson inside the robot sees, keeps balance and moves.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+  
+
+
+<section>
+  <div class="wrap">
     <h2>Where it stands</h2>
     <div class="status">
       <div class="done">
