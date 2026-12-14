@@ -55,8 +55,7 @@ What is already designed and checked in simulation.
 <h2 id="contact">Contact</h2>
 
 For investment and partnership enquiries.
-
-[ULTRAS — seed funding plan](ULTRAS — seed funding plan.md)
+<a href="https://github.com/cmsmanhattan/JiRackHumanoidPlatform/blob/main/ULTRAS%20%E2%80%94%20seed%20funding%20plan.md">ULTRAS — seed funding plan"</a>
 
 Konstantin Grabko<br>
 [grabko@cmsmanhattan.com](mailto:grabko@cmsmanhattan.com)<br>
